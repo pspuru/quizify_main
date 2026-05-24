@@ -1,0 +1,22 @@
+[
+  
+  {
+    "id": "admin001",
+    "name": "Admin User",
+    "email": "admin@quizify.com",
+    "password": "$2b$10$zLne/TmElPlUyE18Pnzj4ukoHS4mSjM8kW/1WY/MDaw9LfxXDhhkm",
+    "role": "admin",
+    "createdAt": "2025-11-20T07:00:00.000Z",
+    "updatedAt": "2025-11-20T07:00:00.000Z"
+  },
+ 
+  {
+    "id": "1779521096405",
+    "name": "puru",
+    "email": "puru@gmail.com",
+    "password": "$2b$10$nPzwwWu0pUplwqr5QUUXL.yUjjASQvl5/QjRU3EVGnIJut.KRlWKm",
+    "role": "admin",
+    "createdAt": "2026-05-23T07:24:56.405Z",
+    "updatedAt": "2026-05-23T07:24:56.673Z"
+  }
+]
