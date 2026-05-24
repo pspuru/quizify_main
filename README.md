@@ -123,7 +123,7 @@ cd quiz-bits
 
 2. **Install Backend Dependencies**
 ```bash
-cd server/server
+
 npm install
 ```
 
@@ -243,42 +243,29 @@ cd client
 npm start  # Starts React development server
 ```
 
-## 📈 Future Enhancements
 
-- 🗄️ **Database Integration** - Migrate from JSON files to MongoDB/PostgreSQL
-- 📊 **Advanced Analytics** - Detailed performance charts and insights
-- 🎵 **Media Support** - Image and audio questions
-- ⏱️ **Timer Features** - Per-question and overall quiz timers
-- 🏆 **Gamification** - Badges, leaderboards, and achievements
-- 📧 **Email Notifications** - Quiz completion and result emails
-- 📱 **Mobile App** - React Native mobile application
-- 🌐 **Multi-language** - Internationalization support
 
-## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
 
-## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 👨‍💻 Author
 
-**Utkarsh**
-- GitHub: [Your GitHub Profile]
-- Email: fanaticvrun09@gmail.com
+**Puru**
+- GitHub: pspuru
+- Email: pspurusharma@gmail.com
 
 ## 🙏 Acknowledgments
 
+- My Project Mentor Hari Krishna
+- Chandigarh University 
 - React team for the amazing framework
 - Express.js community for the robust backend framework
 - Lucide React for beautiful icons
 - All open-source contributors who made this project possible
 
+
+
 ---
 
-⭐ **Star this repository if you found it helpful!**
+
